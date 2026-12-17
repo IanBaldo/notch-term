@@ -2,6 +2,9 @@
 
 Notch Terminal is a lightweight macOS menu bar app that gives you a terminal at the top of your screen. Its panel aligns with the display notch when available and falls back to the top-center of the screen.
 
+<img width="1470" height="956" alt="Screenshot 2026-12-17 at 19 17 07 (2)" src="https://github.com/user-attachments/assets/f7e1fb26-078f-4688-bde5-bc2886386bbd" />
+
+
 ## Features
 
 - Toggle the terminal with the global shortcut **Control + Option + T**.
